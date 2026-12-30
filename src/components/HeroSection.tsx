@@ -73,7 +73,7 @@ export function HeroSection({
               </p>
 
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-stone-700">
-                Az interaktív időutazást{' '}
+                Az időutazás alapja{' '}
                 <a
                   href="https://www.facebook.com/share/p/1JRgquCg7K/"
                   target="_blank"
@@ -81,8 +81,7 @@ export function HeroSection({
                   className="font-semibold underline underline-offset-4 hover:text-stone-950"
                 >
                   Gabor Fodor eredeti Facebook-bejegyzése
-                </a>{' '}
-                ihlette. A csoportfalakon kitalált szereplők vitáznak.
+                </a>. A történet mellett szereplőket, párbeszédeket, poénokat és reakciószámokat is átvettünk tőle.
               </p>
             </div>
 

@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
+    "test": "node --import tsx --test src/utils/archiveLogic.test.ts src/utils/gameLogic.test.ts",
     "lint": "tsc --noEmit"
   },
   "dependencies": {
