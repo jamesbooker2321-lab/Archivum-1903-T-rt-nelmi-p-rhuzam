@@ -78,32 +78,32 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-1905-1',
-          author: 'Nagy István',
+          author: 'Pista bá',
           role: 'fuvaros',
           text: 'Nyugalom, Jóska! Ez csak egy divathóbort. Két-három év, és mindenki visszatér a lovakhoz.',
         },
         {
           id: 'c-1905-2',
-          author: 'Szabó Ferenc',
+          author: 'Feri gazda',
           role: 'patkolókovács',
           text: 'Pontosan! Az én nagyapám is ebből élt, az apám is, én is, és a fiam is ebből fog!',
         },
         {
           id: 'c-1905-3',
-          author: 'Varga Béla',
+          author: 'Béla a bakról',
           role: 'istállótulajdonos',
           text: 'Azt azért megnézném, hogy az automobil hogyan talál haza magától, amikor a gazdája részegen alszik a bakon.',
         },
         {
           id: 'c-1905-4',
-          author: 'Tóth Lajos',
+          author: 'Lajos, a pályaváltó',
           role: 'automobilvezető',
           text: 'Én tavaly átképeztem magam. Most háromszor annyit keresek.',
         },
         {
           id: 'c-1905-5',
           author: 'Adminisztrátor',
-          text: 'Tóth Lajos eltávolítva a csoportból.',
+          text: 'Lajos, a pályaváltó – eltávolítva a csoportból.',
           isAdminAction: true,
         },
       ],
@@ -125,32 +125,32 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-2026-1',
-          author: 'Nagy István',
+          author: 'Pista bá',
           role: 'projektmenedzser',
           text: 'Nyugalom, Jóska! Ez csak egy hype-hullám. Két-három év, és mindenki visszatér a rendes szakemberekhez.',
         },
         {
           id: 'c-2026-2',
-          author: 'Szabó Ferenc',
+          author: 'Feri gazda',
           role: 'senior szakértő',
           text: 'Pontosan! Az én mentorom is ebből élt, én is ebből élek, és húsz év múlva is ugyanerre lesz igény!',
         },
         {
           id: 'c-2026-3',
-          author: 'Varga Béla',
+          author: 'Béla a bakról',
           role: 'ügynökségi partner',
           text: 'Azt azért megnézném, hogy az AI hogyan kéri bocsánatra a dühös ügyfelet péntek este hatkor.',
         },
         {
           id: 'c-2026-4',
-          author: 'Tóth Lajos',
+          author: 'Lajos, a pályaváltó',
           role: 'AI-rendszermérnök',
           text: 'Én tavaly átképeztem magam. Most háromszor annyit számlázok.',
         },
         {
           id: 'c-2026-5',
           author: 'Adminisztrátor',
-          text: 'Tóth Lajos eltávolítva a csoportból.',
+          text: 'Lajos, a pályaváltó – eltávolítva a csoportból.',
           isAdminAction: true,
         },
       ],
@@ -178,7 +178,7 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-1906-1',
-          author: 'Kiss Antal',
+          author: 'Tóni',
           text: 'Megkérdeztem az automobil tulajdonosát, hogy szereti-e őt a járműve. Csak nézett rám. Ennyit erről.',
         },
       ],
@@ -195,7 +195,7 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-2026-1',
-          author: 'Kiss Antal',
+          author: 'Tóni',
           text: 'Megkérdeztem a chatbotot, hogy mit érzett írás közben. Csak generált egy udvarias bekezdést. Ennyit erről.',
         },
       ],
@@ -331,17 +331,17 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-1909-1',
-          author: 'Papp Dezső',
+          author: 'Döme',
           text: 'Persze, aztán majd minden ház mellé külön épületet építenek, amiben az automobilt tartják.',
         },
         {
           id: 'c-1909-2',
-          author: 'Lakatos Imre',
+          author: 'Vasreszelék',
           text: 'Meg majd az egész országot leburkolják, hogy tudjanak rajta közlekedni.',
         },
         {
           id: 'c-1909-3',
-          author: 'Boros János',
+          author: 'Boroshordó',
           text: 'És majd minden utcasarkon benzint árulnak.',
         },
       ],
@@ -357,17 +357,17 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-2026-1',
-          author: 'Papp Dezső',
+          author: 'Döme',
           text: 'Persze, aztán majd minden nappaliba külön szerverszekrényt építenek neki.',
         },
         {
           id: 'c-2026-2',
-          author: 'Lakatos Imre',
+          author: 'Vasreszelék',
           text: 'Meg majd az egész hálózatot újrahúzzák, hogy bírja a forgalmat.',
         },
         {
           id: 'c-2026-3',
-          author: 'Boros János',
+          author: 'Boroshordó',
           text: 'És majd minden előfizetés mellé járni fog ingyen.',
         },
       ],
@@ -399,12 +399,12 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-1910-1',
-          author: 'Kerekes József',
+          author: 'Küllő',
           text: 'Pont az ilyen emberek miatt fog megszűnni a szakmánk!',
         },
         {
           id: 'c-1910-2',
-          author: 'Barta László',
+          author: 'Féknyom',
           text: 'Ha senki nem használná, nem lenne probléma.',
         },
       ],
@@ -424,12 +424,12 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-2026-1',
-          author: 'Kerekes József',
+          author: 'Küllő',
           text: 'Pont az ilyen emberek miatt értéktelenedik el a szakmánk!',
         },
         {
           id: 'c-2026-2',
-          author: 'Barta László',
+          author: 'Féknyom',
           text: 'Ha senki nem használná, nem lenne probléma.',
         },
       ],
@@ -482,11 +482,11 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
     accessionCode: 'IRAT 1908/10-22',
     reactions: { laugh: 2150, like: 640, angry: 98 },
     commentCountBase: 112,
-    mirrorHeadline: '„Újabb AI-generált poszt!” ↔ „Újabb levél, amit automobillal hoztak!”',
+    mirrorHeadline: 'A gépelt körlevéltől a géppel írt posztig',
     mirrorNote:
       'A technológiai viták egyik legviccesebb pillanata, amikor a szkeptikus hozzászólók épp az új technológián keresztül üzenik meg, hogy a régi volt az igazi.',
     era1905: {
-      author: 'Fodor Gábor',
+      author: 'Esti Krónikás',
       role: 'krónikás',
       dateLabel: '1908. október 22.',
       headline: 'Gondoltátok volna, mi történt a lámpagyújtogatókkal?',
@@ -497,57 +497,57 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-lamp-1905-1',
-          author: 'Práger Péter',
+          author: 'Tintafolt',
           role: 'postamester',
           text: 'Újabb gépelt körlevél! Látszik, hogy nem lúdtollal írtad.',
         },
         {
           id: 'c-lamp-1905-2',
-          author: 'Székely Zoltán',
-          text: 'Péter, neked meg automobillal hozták a reggeli újságot lovas kocsi helyett…',
+          author: 'Reggeli Lap',
+          text: 'Tintafolt, neked meg automobillal hozták a reggeli újságot lovas kocsi helyett…',
         },
         {
           id: 'c-lamp-1905-3',
-          author: 'Ujvári Ferenc',
+          author: 'Kanóc',
           text: 'A villanyáram tette munkanélkülivé a lámpagyújtogatókat. És láss csodát, azóta is este világít az utca.',
         },
         {
           id: 'c-lamp-1905-4',
-          author: 'Nagy Tibor',
+          author: 'Gyertyabél',
           text: 'Mondjuk ahogy végigolvastam, kedvem támadt gyertyát venni villanykörte helyett.',
         },
       ],
     },
     era2026: {
-      author: 'Fodor Gábor',
+      author: 'Esti Krónikás',
       role: 'tartalomkészítő',
       dateLabel: '2026. december 30.',
-      headline: 'Készül a lámpagyújtogatós verzió is!',
+      headline: 'Ki kapcsolta le a lámpagyújtó műszakját?',
       paragraphs: [
-        'Szóltak kommentben, hogy az elektromos áram munkanélkülivé tette a lámpagyújtogatókat — pedig azt hittem, az autó volt a csúcs!',
-        'Közben pedig érkezett a kedvenc visszajelzésem: „Újabb AI-generált poszt!”',
-        'Igen, valóban — pont ebben a csoportban, egy algoritmus által kiszolgált idővonalon olvasva.',
+        'A sarkunkon sötét van. Régen szóltam volna a lámpagyújtónak. Most egy hibabejelentő űrlap kérdezi, hogy elmúlt-e már a hiba.',
+        'A posztom alá rögtön befutott a kérdés, hogy gép írta-e.',
+        'A választ még gépelem. A telefonom már háromszor felajánlotta, hogy befejezi helyettem.',
       ],
       comments: [
         {
           id: 'c-lamp-2026-1',
-          author: 'Práger Péter',
-          text: 'Újabb AI-generált poszt.',
+          author: 'Tintafolt',
+          text: 'Ezt a fordulatot mintha a chatbotom is ismerné.',
         },
         {
           id: 'c-lamp-2026-2',
-          author: 'Székely Zoltán',
-          text: 'Újabb levél, amit automobillal hoztak lovas kocsi helyett…',
+          author: 'Reggeli Lap',
+          text: 'A postás se írja a levelet, pedig ő hozza.',
         },
         {
           id: 'c-lamp-2026-3',
-          author: 'Ábel István',
-          text: 'Luddisták! A tűztől az atomenergiáig minden újdonságtól megijedtünk, aztán megtanultuk használni — és jöhet a következő, amitől megint félhetünk.',
+          author: 'Szikra',
+          text: 'Nagyapám a villanyórát figyelte gyanakodva. Én a szószámlálót.',
         },
         {
           id: 'c-lamp-2026-4',
-          author: 'Nagy Tibor',
-          text: 'Mondjuk ahogy végigolvastam, kedvem támadt lovat venni kocsi helyett.',
+          author: 'Gyertyabél',
+          text: 'Én közben beállítottam egy értesítést, ha eladó lesz egy konflis.',
         },
       ],
     },
@@ -559,11 +559,11 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
     accessionCode: 'IRAT 1911/03-19',
     reactions: { angry: 620, like: 890, sad: 315 },
     commentCountBase: 178,
-    mirrorHeadline: '„Nem a lovat cserélik le, hanem a hajtót — és ma mind hajtók vagyunk.”',
+    mirrorHeadline: 'Ki ül majd a bakon?',
     mirrorNote:
       'Ez a legfontosabb ellenérv a teljes vitában: a lépték és a tempó kérdése. Attól még, hogy a félelmek egy része túlzás, a valódi átrendeződés mérete nagyon is jogos vita.',
     era1905: {
-      author: 'Németh Előd',
+      author: 'Menetirányító',
       role: 'fuvarszervező',
       dateLabel: '1911. március 19.',
       headline: 'Egy kényelmetlen különbség',
@@ -574,50 +574,50 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-lvh-1905-1',
-          author: 'Székely Zoltán',
+          author: 'Reggeli Lap',
           text: 'De az automobilt is kezeli valaki, mint régen a bakot. Csak kevesebb ember kell hozzá.',
         },
         {
           id: 'c-lvh-1905-2',
-          author: 'Kovács Sándor',
+          author: 'Hátsó Ülés',
           text: 'A különbség annyi, hogy a fogatok még évtizedekig megmaradtak vidéken — itt viszont sokkal gyorsabb a sebesség.',
         },
         {
           id: 'c-lvh-1905-3',
-          author: 'Szabó Dávid',
+          author: 'Öreg Róka',
           text: 'Ne felejtsd el említeni a 20+ éves kocsihajtói tapasztalatot! Aki 2–3 éve autóval jár, az nem ér semmit.',
         },
       ],
     },
     era2026: {
-      author: 'Németh Előd',
+      author: 'Menetirányító',
       role: 'csapatvezető',
       dateLabel: '2026. december 30.',
-      headline: 'Itt nem a lovat cserélik le, hanem a hajtót.',
+      headline: 'A gép már a beosztást is megírja',
       paragraphs: [
-        'Nagy különbség: 1905-ben egy szűk szakma cserélődött le, és a fogatok vidéken még a hetvenes évekig túléltek.',
-        'Nálunk viszont, ha ráfeküdne a cég a mostani technológiára, a hétből négy–öt ember munkáját már ma ki tudná váltani. És kénytelen is lesz ráfeküdni, különben elfogynak a megrendelések.',
+        'A mi irodánkban ugyanaz a program készít ajánlatot, osztja ki a munkát és írja meg az ügyfélnek, ha késünk.',
+        'Pénteken először végeztünk délre. Hétfőn a főnök megkérdezte, hány asztalt vigyenek át a másik irodába.',
       ],
       comments: [
         {
           id: 'c-lvh-2026-1',
-          author: 'Faludi Zoltán',
-          text: 'Ez nem telefonos csevegőbot, amit 20 dollárért veszel… Adj két évet, és nem lesz kedved humorizálni ezen.',
+          author: 'Próbajárat',
+          text: 'Próbáld ki egyszer a teljes rendszert. A csevegőablakból csak a recepció látszik.',
         },
         {
           id: 'c-lvh-2026-2',
-          author: 'Székely Zoltán',
-          text: 'Egy fenét. Az AI-t is kezeli valaki, mint anno az autót. Csak gyorsabban ment és több fogatot is kiváltott egy gép.',
+          author: 'Reggeli Lap',
+          text: 'Ha két ember helyett egy felügyeli a gépet, attól még van ott ember. Engem az érdekel, hova lett a másik.',
         },
         {
           id: 'c-lvh-2026-3',
-          author: 'Soukup Lajos',
-          text: 'Egy gramm só jobbá teszi az ebédet. Egy kiló só halálos méreg. Az AI-jal nem néhány munkahely megszűnése a gond, hanem ha értéktelenné teszi a tanulást.',
+          author: 'Só és Bors',
+          text: 'A kezdők eddig az egyszerű ügyeken tanultak. Ki fogja ellenőrizni a nehéz eseteket tíz év múlva?',
         },
         {
           id: 'c-lvh-2026-4',
-          author: 'Szabó Dávid',
-          text: 'Ne felejtsd el említeni a több mint 20 éves tapasztalatot: akik 2–3 éve kísérleteznek új eszközökkel, azok nyilván nem értenek semmihez.',
+          author: 'Öreg Róka',
+          text: 'A hirdetésbe azért írjuk bele, hogy az új programhoz tíz év gyakorlat kell. Tegnap jelent meg.',
         },
       ],
     },
@@ -629,11 +629,11 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
     accessionCode: 'IRAT 1911/09-04',
     reactions: { laugh: 3820, angry: 410, sad: 280 },
     commentCountBase: 239,
-    mirrorHeadline: '„Pár hét és a robot már csempéz, glettel, fugáz — jön a digitális ultrakommunizmus!”',
+    mirrorHeadline: 'A robot már a fürdőszobát méri fel',
     mirrorNote:
       'Minden technológiai hullámban megszületik a mindent elsöprő világvége-vízió. Néha vicces túlzás, néha valódi szorongás szól belőle — legtöbbször a kettő egyszerre.',
     era1905: {
-      author: 'Técsi Bernát',
+      author: 'Vakolókanál',
       role: 'kőművesmester',
       dateLabel: '1911. szeptember 4.',
       headline: 'Ne higgyétek, hogy csak a kocsisokról szól!',
@@ -644,7 +644,7 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       comments: [
         {
           id: 'c-rob-1905-1',
-          author: 'Ambrus László',
+          author: 'Gőzfelhő',
           text: 'Vonat, autó, léghajó — mindig ugyanez. Az emberek nagy része szkeptikus (ami nem rossz), aztán mikor mindenki használja: „hű, hát én is, mi van?”',
         },
         {
@@ -656,24 +656,24 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       ],
     },
     era2026: {
-      author: 'Técsi Bernát',
+      author: 'Vakolókanál',
       role: 'kommentelő',
       dateLabel: '2026. december 30.',
-      headline: 'Nem 30 ezer fogathajtó, hanem 2 milliárd ember!',
+      headline: 'A burkoló is nézze meg az apró betűt!',
       paragraphs: [
-        'Semmi köze nincs a jelenlegi AI-apokalipszishez! Amerikában már lakásfelújító robotokat tesztelnek: a ház elé lepakolt csempét behordja, előkészíti a felületet, leburkolja a fürdőszobát, fugáz, glettel, csiszol, fest.',
-        'Pár hét, és villanyt is szerel! Lesz pár tízezer ember, aki a robotszerelő robotot csinálja, aztán jön a digitális ultrakommunizmus.',
+        'A bemutatón a robot délig lerakta a csempét. Az én fürdőszobámban addigra azt is kitalálhatná, melyik fal a ferde.',
+        'Ha megtanul árajánlatot adni és visszahívni az ügyfelet, akkor kezdek igazán aggódni.',
       ],
       comments: [
         {
           id: 'c-rob-2026-1',
-          author: 'Ambrus László',
-          text: 'Autó, vonat, repülőgép… Az emberek nagy része szkeptikus (ami nem rossz), aztán egyszer csak mindenki használja, mire szüksége van.',
+          author: 'Gőzfelhő',
+          text: 'Apám még kinevette a navigációt. Ma már a sarki boltig is bekapcsolja.',
         },
         {
           id: 'c-rob-2026-2',
-          author: 'Futár Iván',
-          text: 'A lovaknak csak az egyik testrésze maradt meg állandó használatban. Azt kapjuk rendszeresen — fizetésként, jogként, elismerésként.',
+          author: 'Kézbesítő',
+          text: 'A mi robotunk már tudja a szakma legfontosabb mondatát. Jövő kedden jövök.',
         },
         {
           id: 'c-rob-2026-3',
@@ -902,7 +902,7 @@ export const REAL_COMMENT_ECHOES: CommentEchoItem[] = [
     id: 'echo-scale',
     theme: 'Lépték és sebesség',
     quote:
-      'Ott egyetlen csoport munkája ment átalakulásba évtizedek alatt, itt viszont egyszerre sok szakmát érint — sokkal gyorsabban.',
+      'Mi történik, ha egyszerre több szakmában változik meg a napi munka?',
     reflection:
       'A legfontosabb szakmai ellenérv: a múltbeli párhuzam irányt mutathat, de nem garantálja ugyanazt a tempót.',
   },
@@ -910,7 +910,7 @@ export const REAL_COMMENT_ECHOES: CommentEchoItem[] = [
     id: 'echo-driver',
     theme: 'Ló vagy hajtó?',
     quote:
-      'Itt nem a lovat cserélik motorra, hanem a hajtót — és ma mindannyian hajtók vagyunk valamilyen szinten.',
+      'Mi marad a hajtónak, ha a gép az útvonalat is maga választja ki?',
     reflection:
       'Az igazi dilemma: ha egy gép önállóan is végrehajt részfeladatokat, hány emberre marad szükség a bakon?',
   },
@@ -918,7 +918,7 @@ export const REAL_COMMENT_ECHOES: CommentEchoItem[] = [
     id: 'echo-salt',
     theme: 'A mérték kérdése',
     quote:
-      'Egy gramm só jobbá teszi az ebédet. Egy kiló só halálos méreg.',
+      'Ki tanítja be a kezdőt, ha a gyakorlófeladatokat már gép végzi?',
     reflection:
       'Amikor egy segédeszköz túl gyorsan túl sok feladatot vesz át, a tanulási pálya és a pályakezdők útja is megváltozik.',
   },
@@ -926,7 +926,7 @@ export const REAL_COMMENT_ECHOES: CommentEchoItem[] = [
     id: 'echo-lamplighter',
     theme: 'Történelmi láncolat',
     quote:
-      'A lámpagyújtogatókat az elektromos áram tette munkanélkülivé.',
+      'A villanylámpával az esti őrjárat egyik feladata is eltűnt.',
     reflection:
       'A tűztől a villanykörtéig és az autótól a repülőgépig minden technológia ugyanazt az emberi ívet járta be: félelem, megszokás, természetes használat.',
   },
@@ -934,7 +934,7 @@ export const REAL_COMMENT_ECHOES: CommentEchoItem[] = [
     id: 'echo-meta',
     theme: 'Önirónia a kommentszekcióban',
     quote:
-      'Újabb AI-generált poszt! — Újabb levél, amit automobillal hoztak lovas kocsi helyett.',
+      'A gépírás hitelességéről ma már automatikus szövegjavaslatokkal vitázunk.',
     reflection:
       'A forma bírálata sokszor meglepően hasonló hangnemben történik az új technológiát használó felületen.',
   },
@@ -942,7 +942,7 @@ export const REAL_COMMENT_ECHOES: CommentEchoItem[] = [
     id: 'echo-horse',
     theme: 'Száraz humor a végére',
     quote:
-      'Ahogy végigolvastam, kedvem támadt lovat venni kocsi helyett.',
+      'A vita végére már az istállóbérlet árát is megnéztem.',
     reflection:
       'Akárhogy is alakul a következő húsz év, egy kis budapesti önirónia mindig jól jön a nagy viták közben.',
   },

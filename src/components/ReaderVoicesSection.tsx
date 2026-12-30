@@ -25,10 +25,10 @@ export function ReaderVoicesSection({ is2026Accent }: ReaderVoicesSectionProps) 
             className="font-display mt-3 text-2xl sm:text-3xl font-semibold tracking-tight text-stone-900"
             style={{ textWrap: 'balance' }}
           >
-            Ami a valódi kommentekben is elhangzott
+            Hol sántít a párhuzam?
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-stone-600">
-            A párhuzam persze sosem tökéletes — és az olvasók pontosan rá is mutattak a legélesebb ellenvetésekre és a legjobb poénokra.
+            Hat gondolat az eredeti Facebook-vitából, saját szavainkkal.
           </p>
         </div>
 
@@ -43,9 +43,9 @@ export function ReaderVoicesSection({ is2026Accent }: ReaderVoicesSectionProps) 
               <p className="font-mono-meta text-[11px] uppercase tracking-wider text-stone-500">
                 {echo.theme}
               </p>
-              <blockquote className="mt-2 font-display text-lg font-medium leading-snug text-stone-900">
-                „{echo.quote}”
-              </blockquote>
+              <h3 className="mt-2 font-display text-lg font-medium leading-snug text-stone-900">
+                {echo.quote}
+              </h3>
               <p className="mt-2 text-sm leading-relaxed text-stone-600">
                 {echo.reflection}
               </p>

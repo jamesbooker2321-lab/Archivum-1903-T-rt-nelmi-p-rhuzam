@@ -82,7 +82,7 @@ export function HeroSection({
                 >
                   Gabor Fodor eredeti Facebook-bejegyzése
                 </a>{' '}
-                ihlette.
+                ihlette. A csoportfalakon kitalált szereplők vitáznak.
               </p>
             </div>
 
