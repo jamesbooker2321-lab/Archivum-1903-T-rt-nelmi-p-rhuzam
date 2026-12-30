@@ -1,0 +1,6 @@
+{
+  "name": "Archívum 1903 — Történelmi párhuzam",
+  "description": "Szatirikus időutazó csoportarchívum: 1905-ös budapesti fogathajtók és a 2026-os mesterséges intelligencia vita párhuzama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
