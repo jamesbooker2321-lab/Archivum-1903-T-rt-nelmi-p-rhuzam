@@ -8,6 +8,13 @@ import {
   formatDeltaLabel,
 } from './gameLogic';
 import { GAME_ENDINGS, GAME_SCENES } from '../data/gameData';
+import {
+  buildFacebookShareUrl,
+  buildNewspaperHeadline,
+  buildNewspaperShareText,
+  isSecretEnding,
+  sanitizePlayerName,
+} from './newspaperCard';
 
 test('clampStats keeps values within defined bounds', () => {
   assert.deepEqual(
@@ -68,3 +75,49 @@ test('formatDeltaLabel formats signed stat deltas cleanly', () => {
   assert.equal(formatDeltaLabel(0, 'K'), null);
   assert.equal(formatDeltaLabel(undefined, 'K'), null);
 });
+
+test('all 243 choice paths reach valid endings and tavern chronicler stays a rare secret ending', () => {
+  const counts: Record<string, number> = {};
+  const walk = (state: ReturnType<typeof createInitialGameState>) => {
+    if (state.completedEndingId) {
+      counts[state.completedEndingId] = (counts[state.completedEndingId] ?? 0) + 1;
+      return;
+    }
+    const scene = GAME_SCENES[state.currentSceneIndex];
+    for (const choice of scene.choices) {
+      walk(applyGameChoice(state, choice.id));
+    }
+  };
+  walk(createInitialGameState());
+  const total = Object.values(counts).reduce((a, b) => a + b, 0);
+  assert.equal(total, 243);
+  assert.equal(counts['ending-tavern'], 1);
+  assert.equal(counts['ending-fleet'], 97);
+  assert.equal(counts['ending-hybrid'], 119);
+  assert.equal(counts['ending-legend'], 26);
+});
+
+test('newspaper card helpers format Hungarian headline, secret flag, and share URL', () => {
+  assert.equal(sanitizePlayerName('   '), 'Kovács József');
+  assert.equal(
+    buildNewspaperHeadline('Jimmy Booker', 'A pesti mobilitás úttörője'),
+    'Jimmy Booker, a pesti mobilitás úttörője'
+  );
+  assert.equal(isSecretEnding('ending-tavern'), true);
+  assert.equal(isSecretEnding('ending-fleet'), false);
+  const text = buildNewspaperShareText({
+    playerName: 'Jimmy Booker',
+    ending: GAME_ENDINGS['ending-tavern'],
+    stats: { money: 85, guildReputation: 50, adaptability: 35 },
+    siteUrl: 'https://archivum-1903.vercel.app/',
+  });
+  assert.ok(text.includes('PESTI HÍRLAP — 1912'));
+  assert.ok(text.includes('Titkos befejezés: 1 / 243 útvonal!'));
+  assert.ok(text.includes('85 korona'));
+  assert.ok(
+    buildFacebookShareUrl('https://archivum-1903.vercel.app/', text).startsWith(
+      'https://www.facebook.com/sharer/sharer.php?'
+    )
+  );
+});
+

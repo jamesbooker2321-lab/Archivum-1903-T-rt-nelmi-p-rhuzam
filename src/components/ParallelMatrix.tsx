@@ -25,7 +25,7 @@ export function ParallelMatrix({
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
         <div className="max-w-2xl">
           <p className="font-mono-meta text-xs uppercase tracking-[0.14em] text-stone-500">
-            Történelmi összevetés · 120 év távlatából
+            Történelmi összevetés · Több mint 120 év távlatából
           </p>
           <h2
             className="font-display mt-3 text-3xl sm:text-4xl font-semibold tracking-tight text-stone-900"

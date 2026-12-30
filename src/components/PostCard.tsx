@@ -269,7 +269,9 @@ export function PostCard({
             }`}
           >
             <p className="font-mono-meta text-[11px] uppercase tracking-wider text-stone-500">
-              {era === '1905' ? '120 évvel később · 2026' : '120 évvel korábban · 1905'}
+              {era === '1905'
+                ? 'Több mint 120 évvel később · 2026'
+                : 'Több mint 120 évvel korábban · 1905'}
             </p>
             <p className="font-display mt-1 text-base font-semibold text-stone-900">
               {era === '1905' ? post.mirrorHeadline : post.era1905.paragraphs[0] ?? post.era1905.headline}

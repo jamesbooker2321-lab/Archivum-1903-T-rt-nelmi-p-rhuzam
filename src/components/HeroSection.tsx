@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Search, X } from 'lucide-react';
 import { GROUP_META, HERO_IMAGES } from '../data/archiveData';
+import { FUTURE_2147_HERO, FUTURE_2147_META } from '../data/future2147Data';
 import type { ContentFilter, EraMode } from '../types/archive';
 import { formatHungarianCount } from '../utils/archiveLogic';
 
@@ -22,16 +23,29 @@ export function HeroSection({
   onSearchChange,
 }: HeroSectionProps) {
   const [imageError, setImageError] = useState(false);
+  const is2147 = eraMode === '2147';
   const activeEra = eraMode === '2026' ? '2026' : '1905';
-  const meta = activeEra === '2026' ? GROUP_META.era2026 : GROUP_META.era1905;
-  const heroImage = activeEra === '2026' ? HERO_IMAGES.era2026 : HERO_IMAGES.era1905;
-  const is2026 = activeEra === '2026';
+  const meta = is2147
+    ? FUTURE_2147_META
+    : activeEra === '2026'
+      ? GROUP_META.era2026
+      : GROUP_META.era1905;
+  const heroImage = is2147
+    ? FUTURE_2147_HERO
+    : activeEra === '2026'
+      ? HERO_IMAGES.era2026
+      : HERO_IMAGES.era1905;
+  const is2026 = activeEra === '2026' && !is2147;
 
   return (
     <section
       id="top"
       className={`border-b era-transition ${
-        is2026 ? 'border-stone-200 bg-white' : 'border-[#d6cebe] bg-[#fbf9f5]'
+        is2147
+          ? 'border-[#c9d6dc] bg-[#f4f7f9]'
+          : is2026
+            ? 'border-stone-200 bg-white'
+            : 'border-[#d6cebe] bg-[#fbf9f5]'
       }`}
     >
       <div className="mx-auto max-w-[1200px] px-4 pt-8 pb-8 sm:px-6 lg:pt-12 lg:pb-10">
@@ -40,9 +54,11 @@ export function HeroSection({
           <div className="flex flex-col justify-between lg:col-span-6">
             <div>
               <p className="font-mono-meta text-xs uppercase tracking-[0.14em] text-stone-500">
-                {activeEra === '2026'
-                  ? 'II. Kiállítás · 2026 · Korabeli tükörkép'
-                  : 'I. Kiállítás · 1903–1912 · Titkos csoportarchívum'}
+                {is2147
+                  ? FUTURE_2147_META.eyebrow
+                  : activeEra === '2026'
+                    ? 'II. Kiállítás · 2026 · Korabeli tükörkép'
+                    : 'I. Kiállítás · 1903–1912 · Titkos csoportarchívum'}
               </p>
 
               <h1
@@ -62,7 +78,11 @@ export function HeroSection({
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-stone-600 font-mono-meta">
                 <span>{meta.privacy}</span>
                 <span aria-hidden="true">·</span>
-                <span>{formatHungarianCount(meta.memberCount)} tag</span>
+                <span>
+                  {is2147
+                    ? FUTURE_2147_META.catalogCode
+                    : `${formatHungarianCount((meta as typeof GROUP_META.era1905).memberCount)} tag`}
+                </span>
                 <span aria-hidden="true">·</span>
                 <span>{meta.location}</span>
                 <span aria-hidden="true">·</span>
@@ -79,9 +99,11 @@ export function HeroSection({
                   key={heroImage}
                   src={heroImage}
                   alt={
-                    is2026
-                      ? 'Modern budapesti iroda panorámája a Dunára és a Parlamentre egy zsebórával az asztalon'
-                      : '1905-ös budapesti Andrássy út lovas bérkocsikkal és egy korai rézlámpás automobillal'
+                    is2147
+                      ? '2147-es budapesti múzeumi kiállítóterem a Duna-parton a Parlament látképével és egy üveglapba zárt régi bejegyzéssel'
+                      : is2026
+                        ? 'Modern budapesti iroda panorámája a Dunára és a Parlamentre egy zsebórával az asztalon'
+                        : '1905-ös budapesti Andrássy út lovas bérkocsikkal és egy korai rézlámpás automobillal'
                   }
                   referrerPolicy="no-referrer"
                   onError={() => setImageError(true)}
@@ -96,9 +118,11 @@ export function HeroSection({
                 </div>
               )}
               <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/35 to-transparent px-4 py-3 text-xs italic text-stone-100">
-                {is2026
-                  ? 'Budapesti látkép, 2026 — 120 évvel az első bérkocsi-vita után.'
-                  : 'Budapest, 1905 — Konflisok és az első automobilok közös utcaképe.'}
+                {is2147
+                  ? FUTURE_2147_META.caption
+                  : is2026
+                    ? 'Budapesti látkép, 2026 — Több mint 120 évvel az első bérkocsi-vita után.'
+                    : 'Budapest, 1905 — Konflisok és az első automobilok közös utcaképe.'}
               </figcaption>
             </figure>
           </div>
@@ -115,14 +139,19 @@ export function HeroSection({
             <div
               role="tablist"
               aria-label="Idősík választó"
-              className={`inline-flex items-center gap-1 rounded-sm p-1 ${
-                is2026 ? 'bg-stone-100' : 'bg-[#ece6da]'
+              className={`inline-flex flex-wrap items-center gap-1 rounded-sm p-1 ${
+                is2147
+                  ? 'bg-[#e3ebef]'
+                  : is2026
+                    ? 'bg-stone-100'
+                    : 'bg-[#ece6da]'
               }`}
             >
               {(
                 [
                   { id: '1905', label: '1905–1912' },
                   { id: '2026', label: '2026 · MI' },
+                  { id: '2147', label: '2147 · Lelet' },
                   { id: 'parallel', label: 'Párhuzam' },
                 ] as Array<{ id: EraMode; label: string }>
               ).map((tab) => {
@@ -134,7 +163,7 @@ export function HeroSection({
                     role="tab"
                     aria-selected={active}
                     onClick={() => onEraModeChange(tab.id)}
-                    className={`rounded-sm px-3 py-1.5 text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
+                    className={`rounded-sm px-2.5 py-1.5 text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
                       active
                         ? 'bg-white text-stone-900 shadow-xs'
                         : 'text-stone-600 hover:text-stone-900'
@@ -146,8 +175,8 @@ export function HeroSection({
               })}
             </div>
 
-            {/* Category filter tabs (shown when viewing feeds) */}
-            {eraMode !== 'parallel' && (
+            {/* Category filter tabs (shown when viewing 1905/2026 feeds) */}
+            {eraMode !== 'parallel' && !is2147 && (
               <div
                 className="flex flex-wrap items-center gap-x-1 gap-y-1"
                 role="group"
@@ -192,7 +221,7 @@ export function HeroSection({
           </div>
 
           {/* Search input */}
-          {eraMode !== 'parallel' && (
+          {eraMode !== 'parallel' && !is2147 && (
             <div className="relative w-full md:w-64">
               <label htmlFor="archive-search" className="sr-only">
                 Keresés a csoportarchívumban

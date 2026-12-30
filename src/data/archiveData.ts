@@ -37,7 +37,7 @@ export const GROUP_META = {
     location: 'Kárpát-medence és globális hálózat',
     founded: 'Alapítva 2023. március 12.',
     introLead:
-      'És akkor ugorjunk 120 évet… A képzeletbeli csoport mai megfelelője könnyen lehetne pontosan ugyanez a beszélgetés.',
+      'És akkor ugorjunk több mint 120 évet… A képzeletbeli csoport mai megfelelője könnyen lehetne pontosan ugyanez a beszélgetés.',
     about:
       'A csoport azért jött létre, hogy a tisztességes munkából élő szövegírók, grafikusok, programozók, fordítók, elemzők, ügyintézők és tanácsadók közösen léphessenek fel az egyre terjedő mesterséges intelligencia jelentette veszélyekkel szemben. Osszuk meg tapasztalatainkat, és segítsük egymást ezekben a bizonytalan időkben!',
     rules: [
@@ -60,7 +60,7 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
     commentCountBase: 146,
     mirrorHeadline: '„12 éve én viszem az ügyfelet — majd megnézzük, amikor hallucinál.”',
     mirrorNote:
-      'Az elvesztett törzsügyfél miatti felháborodás és a „csak divathóbort, pár év és elmúlik” jóslat 120 év elteltével szinte szóról szóra ugyanígy hangzik el szakmai fórumokon.',
+      'Az elvesztett törzsügyfél miatti felháborodás és a „csak divathóbort, pár év és elmúlik” jóslat több mint 120 év elteltével szinte szóról szóra ugyanígy hangzik el szakmai fórumokon.',
     era1905: {
       author: 'Kovács József',
       role: 'bérkocsis',
@@ -121,7 +121,7 @@ export const ARCHIVE_POSTS: ArchivePost[] = [
       image: '/src/assets/images/post_coachman_motorcar_1798628817322.jpg',
       imageAlt:
         'Történelmi párhuzam: bérkocsis és korai automobil 1905-ös budapesti utcán',
-      imageCaption: '1. ábra — 120 évvel ezelőtt ugyanezt a pillanatot már lefényképezték.',
+      imageCaption: '1. ábra — Több mint 120 évvel ezelőtt ugyanezt a pillanatot már lefényképezték.',
       comments: [
         {
           id: 'c-2026-1',

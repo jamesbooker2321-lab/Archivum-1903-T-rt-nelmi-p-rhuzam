@@ -2,6 +2,7 @@ import { RotateCcw, Compass, ArrowRight, Award } from 'lucide-react';
 import { GAME_ENDINGS, GAME_SCENES } from '../data/gameData';
 import type { GameState, PersistedGameProgress } from '../types/game';
 import { formatDeltaLabel } from '../utils/gameLogic';
+import { NewspaperResultCard } from './NewspaperResultCard';
 
 interface AdventureGameProps {
   gameState: GameState;
@@ -194,7 +195,12 @@ export function AdventureGame({
                   „{completedEnding.moral}”
                 </p>
 
-                <div className="mt-7 flex flex-wrap items-center gap-4">
+                <NewspaperResultCard
+                  ending={completedEnding}
+                  stats={gameState.stats}
+                />
+
+                <div className="mt-7 flex flex-wrap items-center gap-4 border-t border-stone-200/90 pt-5">
                   <button
                     type="button"
                     onClick={onRestart}

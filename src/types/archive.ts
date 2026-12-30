@@ -1,4 +1,4 @@
-export type EraMode = '1905' | '2026' | 'parallel';
+export type EraMode = '1905' | '2026' | '2147' | 'parallel';
 export type ContentFilter = 'all' | 'post' | 'poll' | 'pinned';
 export type ReactionKey = 'like' | 'love' | 'laugh' | 'angry' | 'sad';
 

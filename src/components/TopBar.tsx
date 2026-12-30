@@ -15,13 +15,16 @@ export function TopBar({
   onNavigateSection,
 }: TopBarProps) {
   const is2026 = eraMode === '2026';
+  const is2147 = eraMode === '2147';
 
   return (
     <header
       className={`sticky top-0 z-40 border-b backdrop-blur-md era-transition ${
-        is2026
-          ? 'border-stone-200 bg-white/92 text-stone-900'
-          : 'border-[#d6cebe] bg-[#fbf9f5]/92 text-[#1c1917]'
+        is2147
+          ? 'border-[#c9d6dc] bg-[#f4f7f9]/92 text-slate-900'
+          : is2026
+            ? 'border-stone-200 bg-white/92 text-stone-900'
+            : 'border-[#d6cebe] bg-[#fbf9f5]/92 text-[#1c1917]'
       }`}
     >
       <div className="mx-auto flex h-14 max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6 lg:gap-8">
@@ -34,7 +37,7 @@ export function TopBar({
           }}
           className="font-display text-lg font-semibold tracking-tight whitespace-nowrap shrink-0 hover:opacity-80 transition-opacity"
         >
-          {is2026 ? 'Archívum 2026' : 'Archívum 1903'}
+          {is2147 ? 'Archívum 2147' : is2026 ? 'Archívum 2026' : 'Archívum 1903'}
         </a>
 
         {/* Zone 2: 4 clean single-line text nav links */}

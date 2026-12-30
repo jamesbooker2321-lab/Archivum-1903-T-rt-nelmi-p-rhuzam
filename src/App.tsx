@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { AcademyModal } from './components/AcademyModal';
 import { AdventureGame } from './components/AdventureGame';
 import { EpilogueSection } from './components/EpilogueSection';
+import { Future2147Section } from './components/Future2147Section';
 import { HeroSection } from './components/HeroSection';
 import { ParallelMatrix } from './components/ParallelMatrix';
 import { PollCard } from './components/PollCard';
@@ -92,6 +93,7 @@ export default function App() {
 
   const activeFeedEra: '1905' | '2026' = eraMode === '2026' ? '2026' : '1905';
   const is2026Accent = eraMode === '2026';
+  const is2147Mode = eraMode === '2147';
 
   useEffect(() => {
     try {
@@ -272,7 +274,11 @@ export default function App() {
   return (
     <div
       className={`min-h-screen overflow-x-clip era-transition ${
-        is2026Accent ? 'bg-white text-stone-900' : 'bg-[#fbf9f5] text-[#1c1917]'
+        is2147Mode
+          ? 'bg-[#f4f7f9] text-slate-900'
+          : is2026Accent
+            ? 'bg-white text-stone-900'
+            : 'bg-[#fbf9f5] text-[#1c1917]'
       }`}
     >
       <TopBar
@@ -303,8 +309,18 @@ export default function App() {
           onSearchChange={setSearchQuery}
         />
 
+        {/* 2147 reverse time-travel archaeological exhibition */}
+        {is2147Mode && (
+          <Future2147Section
+            onJumpToEra={(era) => {
+              setEraMode(era);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+          />
+        )}
+
         {/* Main Archival Feed + Curatorial Sidebar */}
-        {eraMode !== 'parallel' && (
+        {eraMode !== 'parallel' && !is2147Mode && (
           <section
             id="csoportfal"
             className="mx-auto max-w-[1200px] px-4 py-10 sm:px-6 sm:py-12"
