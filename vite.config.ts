@@ -27,6 +27,32 @@ export default defineConfig(() => {
           }
         },
       },
+      {
+        name: 'inject-og-origin',
+        transformIndexHtml(html: string): string {
+          const rawOrigin =
+            process.env.VITE_SITE_URL ||
+            (process.env.VERCEL_PROJECT_PRODUCTION_URL
+              ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+              : '') ||
+            (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '') ||
+            process.env.APP_URL ||
+            '';
+          const origin = rawOrigin.replace(/\/+$/, '');
+          const imageUrl = origin
+            ? `${origin}/og-preview.jpg`
+            : '/og-preview.jpg';
+          let next = html.replace(/__OG_IMAGE_URL__/g, imageUrl);
+          const canonicalTags = origin
+            ? [
+                `<meta property="og:url" content="${origin}/" />`,
+                `<link rel="canonical" href="${origin}/" />`,
+              ].join('\n    ')
+            : '';
+          next = next.replace('<!-- __OG_CANONICAL__ -->', canonicalTags);
+          return next;
+        },
+      },
     ],
     // Pre-bundle pre-installed React hook libraries at boot so lazy discovery
     // with HMR disabled cannot split React across mismatched .vite/deps hashes.
